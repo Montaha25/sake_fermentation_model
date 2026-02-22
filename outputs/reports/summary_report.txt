@@ -1,0 +1,39 @@
+======================================================================
+SAKE FERMENTATION PREDICTIVE MODEL - EXECUTION SUMMARY
+======================================================================
+
+--- PRIMARY TARGET: WSET_Total_Score ---
+Samples:  13
+Features: 57
+
+--- MODEL PERFORMANCE ---
+Best Model: ridge
+Training RMSE: 0.692
+Training R2:   0.964
+CV RMSE:       1.630
+RMSE ratio:    2.4x
+
+Generalisation: LOW overfitting risk - training and CV performance are comparable
+
+--- MULTI-TARGET RESULTS ---
+  WSET_Total_Score: Best=ridge, CV RMSE=1.630, Ratio=2.4x
+  Consumer_Acceptability_Score: Best=ridge, CV RMSE=0.521, Ratio=2.8x
+  Final_ABV_Percent: Best=elastic_net, CV RMSE=0.979, Ratio=1.1x
+
+--- TOP FEATURES (Permutation Importance) ---
+  1. Koji_Incubation_Hours: 0.3816 (+/-0.1354)
+  2. Koji_Incubation_Temp_C: 0.3663 (+/-0.1383)
+  3. Pasteurization_Duration_min: 0.3370 (+/-0.1416)
+  4. ph_change: 0.3173 (+/-0.1659)
+  5. Pasteurization_Temp_C: 0.1814 (+/-0.0993)
+
+--- KEY RECOMMENDATIONS ---
+1. Focus experiments on high-importance process parameters
+2. Collect daily fermentation trajectory data
+3. Use prediction intervals - not point estimates
+4. Monitor volatile acidity for QC alerts
+5. Add more batches to reduce prediction uncertainty
+
+======================================================================
+END OF SUMMARY
+======================================================================

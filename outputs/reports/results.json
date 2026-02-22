@@ -1,0 +1,431 @@
+{
+  "training_samples": 13,
+  "training_features": 57,
+  "best_model": "ridge",
+  "multi_target_results": {
+    "WSET_Total_Score": {
+      "best_model": "ridge",
+      "n_samples": 13,
+      "train_r2": 0.9639276633854057,
+      "train_rmse": 0.6923866110419598,
+      "cv_rmse": 1.630049647260171,
+      "rmse_ratio": 2.354247787673334,
+      "severity": "low"
+    },
+    "Consumer_Acceptability_Score": {
+      "best_model": "ridge",
+      "n_samples": 13,
+      "train_r2": 0.9453188257738407,
+      "train_rmse": 0.1873831158684286,
+      "cv_rmse": 0.5208140966586887,
+      "rmse_ratio": 2.7794078150796646,
+      "severity": "moderate"
+    },
+    "Final_ABV_Percent": {
+      "best_model": "elastic_net",
+      "n_samples": 11,
+      "train_r2": 0.6396401965094323,
+      "train_rmse": 0.9126866933948898,
+      "cv_rmse": 0.9792391322502154,
+      "rmse_ratio": 1.072919260614804,
+      "severity": "low"
+    }
+  },
+  "permutation_importance": {
+    "Koji_Incubation_Hours": {
+      "mean": 0.3815586992831566,
+      "std": 0.1354416318870233
+    },
+    "Koji_Incubation_Temp_C": {
+      "mean": 0.36629533604060655,
+      "std": 0.13828139575765797
+    },
+    "Pasteurization_Duration_min": {
+      "mean": 0.33701698393601504,
+      "std": 0.14164411396035537
+    },
+    "ph_change": {
+      "mean": 0.3173147613914668,
+      "std": 0.16589098220760154
+    },
+    "Pasteurization_Temp_C": {
+      "mean": 0.18140851427032315,
+      "std": 0.09925685961301553
+    },
+    "Addition_3_Rice_kg": {
+      "mean": 0.17713071502369143,
+      "std": 0.10295069665299789
+    },
+    "Addition_3_Water_L": {
+      "mean": 0.17683463112028433,
+      "std": 0.10285969243926832
+    },
+    "Addition_1_Rice_kg": {
+      "mean": 0.16806380379562824,
+      "std": 0.09619388427101404
+    },
+    "Addition_1_Water_L": {
+      "mean": 0.1677194452959615,
+      "std": 0.09608625219395937
+    },
+    "Final_Acidity_mL": {
+      "mean": 0.16102085404205918,
+      "std": 0.09846847813356387
+    },
+    "Addition_2_Water_L": {
+      "mean": 0.1519227825990902,
+      "std": 0.08906743518686552
+    },
+    "Addition_2_Rice_kg": {
+      "mean": 0.15192278259909012,
+      "std": 0.08906743518686543
+    },
+    "Pressing_Pressure_PSI": {
+      "mean": 0.13302957883056907,
+      "std": 0.07567021365781117
+    },
+    "acidity_increase": {
+      "mean": 0.13030224382468342,
+      "std": 0.08693513590291048
+    },
+    "Moto_Duration_Days": {
+      "mean": 0.12329611735135095,
+      "std": 0.08466555359337964
+    },
+    "Initial_Acidity_mL": {
+      "mean": 0.1145081523936807,
+      "std": 0.07756171513755612
+    },
+    "total_fermentation_days": {
+      "mean": 0.08686137258719058,
+      "std": 0.06438746297723144
+    },
+    "temp_drop": {
+      "mean": 0.0847572296790839,
+      "std": 0.06717223493078403
+    },
+    "Aging_Duration_Days": {
+      "mean": 0.07628019890434239,
+      "std": 0.06398499800477783
+    },
+    "Final_Temperature_C": {
+      "mean": 0.07262607141633345,
+      "std": 0.058485062065634065
+    },
+    "fermentation_rate": {
+      "mean": 0.06989261165276499,
+      "std": 0.05409774063368378
+    },
+    "sugar_consumed": {
+      "mean": 0.06589356921675274,
+      "std": 0.05676004782091676
+    },
+    "Final_Brix": {
+      "mean": 0.06335037310332087,
+      "std": 0.0562084262444908
+    },
+    "Initial_Brix/Sugar": {
+      "mean": 0.06201987532095906,
+      "std": 0.053417113361457165
+    },
+    "volume_to_rice_ratio": {
+      "mean": 0.060414503678014556,
+      "std": 0.030416436576693913
+    },
+    "koji_to_rice_ratio": {
+      "mean": 0.05839034296780483,
+      "std": 0.040304141555945784
+    },
+    "Initial_pH": {
+      "mean": 0.054802501177697256,
+      "std": 0.05122088690374986
+    },
+    "Moromi_Duration_Days": {
+      "mean": 0.051935285089497706,
+      "std": 0.046260448533364244
+    },
+    "Ambient_Humidity_Percent": {
+      "mean": 0.0397632252805538,
+      "std": 0.039577266698626885
+    },
+    "thermal_exposure": {
+      "mean": 0.036375000011994466,
+      "std": 0.03745517466879406
+    },
+    "Lowest_pH": {
+      "mean": 0.036030019090752714,
+      "std": 0.03696389184090985
+    },
+    "Peak_Brix": {
+      "mean": 0.03597618108400198,
+      "std": 0.036655067230131386
+    },
+    "Water_pH": {
+      "mean": 0.035713185606244466,
+      "std": 0.03620617206479319
+    },
+    "ph_drop": {
+      "mean": 0.029404557711487984,
+      "std": 0.042342751346791295
+    },
+    "Rice_Weight_kg": {
+      "mean": 0.011957986881839211,
+      "std": 0.019106079408259334
+    },
+    "Aging_Temperature_C": {
+      "mean": 0.011901970888148485,
+      "std": 0.02272196483303359
+    },
+    "Koji_Weight_kg": {
+      "mean": 0.011858840206885426,
+      "std": 0.01898176677843626
+    },
+    "Pressing_Method_Centrifuge": {
+      "mean": 0.010885256795449275,
+      "std": 0.009265890643346243
+    },
+    "Fermentation_Vessel_Volume_L": {
+      "mean": 0.01017364459362881,
+      "std": 0.018034931022955024
+    },
+    "Initial_Temperature_C": {
+      "mean": 0.007412066329187726,
+      "std": 0.015176734818800176
+    },
+    "polish_x_duration": {
+      "mean": 0.006883944061886259,
+      "std": 0.013853628484046145
+    },
+    "temp_range": {
+      "mean": 0.006209582937992819,
+      "std": 0.023895329223654328
+    },
+    "Final_pH": {
+      "mean": 0.005789488394252284,
+      "std": 0.011235628631274957
+    },
+    "Peak_Fermentation_Day": {
+      "mean": 0.005557612469144698,
+      "std": 0.026881966689789618
+    },
+    "Rice_Polish_Ratio": {
+      "mean": 0.004981212119794879,
+      "std": 0.02907776293812383
+    },
+    "Duration_Days": {
+      "mean": 0.0035710024229704223,
+      "std": 0.007797464717776577
+    },
+    "Moto_Type_Sokujo": {
+      "mean": 0.0022602249485100348,
+      "std": 0.0037704925252540836
+    },
+    "Pressing_Method_Traditional fune press": {
+      "mean": 0.0022602249485100348,
+      "std": 0.0037704925252540836
+    },
+    "Yeast_Propagation_Method_Natural propagation": {
+      "mean": 0.0022602249485100348,
+      "std": 0.0037704925252540836
+    },
+    "Peak_Temperature_C": {
+      "mean": 0.0010640571654948693,
+      "std": 0.0026347117474135643
+    },
+    "Pasteurization_YN": {
+      "mean": 0.0008895764155296027,
+      "std": 0.0038680281481575426
+    },
+    "Yeast_Propagation_Method_Pre-culture": {
+      "mean": 0.0008802813647189433,
+      "std": 0.003803648062589677
+    },
+    "temp_x_duration": {
+      "mean": 0.0006740027907103725,
+      "std": 0.005098184651535317
+    },
+    "Pressing_Method_Hydraulic press": {
+      "mean": 0.0006392264219537147,
+      "std": 0.004353323013494555
+    },
+    "Yeast_Propagation_Method_Starter culture": {
+      "mean": 0.0004340641158221914,
+      "std": 0.0026005213354482826
+    },
+    "Water_Hardness_ppm": {
+      "mean": -0.00024091799906088193,
+      "std": 0.001194210219231863
+    },
+    "polish_x_temp": {
+      "mean": -0.0005233503464634858,
+      "std": 0.017586449357894902
+    }
+  },
+  "feature_importance": {
+    "Koji_Incubation_Hours": 0.3245426450920987,
+    "Koji_Incubation_Temp_C": 0.3194419100808227,
+    "ph_change": 0.30518351299333657,
+    "Pasteurization_Duration_min": 0.29462449828924675,
+    "Pasteurization_Temp_C": 0.2133978012099509,
+    "Addition_3_Rice_kg": 0.21275590685128795,
+    "Addition_3_Water_L": 0.2125673098679228,
+    "Final_Acidity_mL": 0.20937128358861912,
+    "Addition_1_Rice_kg": 0.20468577254405243,
+    "Addition_1_Water_L": 0.20445985046713624,
+    "Addition_2_Water_L": 0.19291681476518116,
+    "Addition_2_Rice_kg": 0.19291681476518105,
+    "acidity_increase": 0.1904926172362239,
+    "Moto_Duration_Days": 0.17922280223336717,
+    "Pressing_Pressure_PSI": 0.177114431376162,
+    "Initial_Acidity_mL": 0.16898606066091734,
+    "temp_drop": 0.16846685201215142,
+    "total_fermentation_days": 0.1469597790293134,
+    "Aging_Duration_Days": 0.13887675940078165,
+    "Final_Temperature_C": 0.1357897975308559,
+    "Final_Brix": 0.125718720644545,
+    "fermentation_rate": 0.12346936073678001,
+    "sugar_consumed": 0.12203590646116969,
+    "Initial_pH": 0.11891103637566713,
+    "koji_to_rice_ratio": 0.11859200024124018,
+    "volume_to_rice_ratio": 0.11677108876771429,
+    "Initial_Brix/Sugar": 0.11602572386201905,
+    "Moromi_Duration_Days": 0.11129173984557043,
+    "thermal_exposure": 0.10549898823014932,
+    "ph_drop": 0.09902907065121716,
+    "Ambient_Humidity_Percent": 0.09713047007900401,
+    "Lowest_pH": 0.08500380638654978,
+    "Water_pH": 0.08498007386242101,
+    "Peak_Brix": 0.08266896504296661,
+    "Rice_Polish_Ratio": 0.06942727701303213,
+    "Pressing_Method_Centrifuge": 0.0680087329265567,
+    "temp_range": 0.0629607539361528,
+    "Peak_Fermentation_Day": 0.059410327724701006,
+    "Aging_Temperature_C": 0.05092211019434542,
+    "Rice_Weight_kg": 0.04883134927764615,
+    "Koji_Weight_kg": 0.0485628498341662,
+    "polish_x_duration": 0.045635672544418755,
+    "Fermentation_Vessel_Volume_L": 0.044992197535143795,
+    "polish_x_temp": 0.04360254895956294,
+    "Initial_Temperature_C": 0.035252554947446335,
+    "Pressing_Method_Traditional fune press": 0.03436745883760562,
+    "Yeast_Propagation_Method_Natural propagation": 0.03436745883760562,
+    "Moto_Type_Sokujo": 0.03436745883760561,
+    "Yeast_Propagation_Method_Pre-culture": 0.029973290148324006,
+    "Final_pH": 0.028164114234596412,
+    "Duration_Days": 0.023339189265156296,
+    "Pressing_Method_Hydraulic press": 0.022990973448220993,
+    "Pasteurization_YN": 0.01855221844959752,
+    "temp_x_duration": 0.015470781571606614,
+    "Yeast_Propagation_Method_Starter culture": 0.013579904113642939,
+    "Peak_Temperature_C": 0.006565561342693456,
+    "Water_Hardness_ppm": 0.002999619312156658
+  },
+  "generalization_gap": {
+    "r2_gap": null,
+    "cv_r2": null,
+    "train_rmse": 0.6923866110419598,
+    "cv_rmse": 1.630049647260171,
+    "rmse_ratio": 2.354247787673334,
+    "rmse_increase_pct": 135.4247787673334,
+    "interpretation": "LOW overfitting risk - training and CV performance are comparable",
+    "severity": "low"
+  },
+  "gpr_uncertainty": {
+    "predictions": [
+      38.87021765206763,
+      39.26708025024451,
+      43.538730201829324,
+      40.95087525727804,
+      46.78969655436399,
+      39.17233622107433,
+      38.05993110297729,
+      40.866506266681235,
+      38.591121743420985,
+      38.591121743420985,
+      36.63898739405882,
+      38.720869186324926,
+      48.84346605071695
+    ],
+    "lower_95": [
+      36.6217052653851,
+      37.02957610343871,
+      41.035435643261756,
+      38.5436091204786,
+      44.36544713558912,
+      36.73330577461278,
+      35.58392192531964,
+      38.33580098773377,
+      36.42697937239332,
+      36.42697937239332,
+      34.21537028940671,
+      36.35069889733704,
+      46.35930789531188
+    ],
+    "upper_95": [
+      41.11873003875016,
+      41.504584397050316,
+      46.04202476039689,
+      43.358141394077485,
+      49.21394597313886,
+      41.61136666753588,
+      40.53594028063493,
+      43.3972115456287,
+      40.75526411444865,
+      40.75526411444865,
+      39.06260449871094,
+      41.09103947531281,
+      51.32762420612202
+    ]
+  },
+  "model_comparison": {
+    "Model": {
+      "0": "ridge",
+      "4": "gaussian_process",
+      "1": "elastic_net",
+      "3": "gradient_boosting",
+      "2": "random_forest"
+    },
+    "Train_R2": {
+      "0": 0.9639276633854057,
+      "4": 0.9847640640315464,
+      "1": 0.8715552944596404,
+      "3": 0.9501591366808712,
+      "2": 0.7820304800038191
+    },
+    "Train_RMSE": {
+      "0": 0.6923866110419598,
+      "4": 0.4499829857739905,
+      "1": 1.306530725376539,
+      "3": 0.8138686161461889,
+      "2": 1.7019994192550447
+    },
+    "CV_RMSE_Mean": {
+      "0": 1.630049647260171,
+      "4": 1.8701961933273792,
+      "1": 1.9562170453803336,
+      "3": 2.2898321523479432,
+      "2": 2.3896190476190498
+    },
+    "CV_RMSE_Std": {
+      "0": 1.3863012721023646,
+      "4": 1.3687113264341577,
+      "1": 1.387149891437963,
+      "3": 1.6624009793886216,
+      "2": 1.9646567137709545
+    },
+    "CV_R2_Mean": {
+      "0": null,
+      "4": null,
+      "1": null,
+      "3": null,
+      "2": null
+    },
+    "CV_R2_Std": {
+      "0": null,
+      "4": null,
+      "1": null,
+      "3": null,
+      "2": null
+    }
+  }
+}

@@ -1,0 +1,541 @@
+======================================================================
+EXPLORATORY DATA ANALYSIS - Sake Fermentation Dataset
+======================================================================
+
+----------------------------------------------------------------------
+1. DATASET OVERVIEW
+----------------------------------------------------------------------
+Specimens (rows):  13
+Variables (cols):  105
+Numeric columns:  59
+Categorical/text: 46
+Batch IDs: JP_H6_60, JP_K7_70, JP_K701_70, US_Titan_65, JP_Ginjo_50, JP_Junmai_70, US_Calrose_68, JP_Kimoto_65, JP_Pottery_Unglazed, JP_Pottery_Glazed, JP_Torulaspora_60, US_Bayanus_65, JP_Daiginjo_40
+Target variables present: 6
+  - WSET_Total_Score (13/13 non-null)
+  - Consumer_Acceptability_Score (13/13 non-null)
+  - Final_ABV_Percent (11/13 non-null)
+  - Final_SMV (11/13 non-null)
+  - Final_Acidity (11/13 non-null)
+  - Amino_Acidity (11/13 non-null)
+
+----------------------------------------------------------------------
+2. MISSING DATA ANALYSIS
+----------------------------------------------------------------------
+Fully observed columns:   61
+Partially missing (<=50%): 37
+High missingness (>50%):  7
+
+High-missingness columns:
+  - Off_Flavor_Descriptors: 84.6%
+  - Flavor_Spice_Descriptors: 84.6%
+  - Flavor_Nutty_Descriptors: 69.2%
+  - Lactic_Acid_Bacteria/lactic acid added: 69.2%
+  - LAB_Addition_Timing: 69.2%
+  - Filtration_Method: 53.8%
+  - Flavor_Floral_Descriptors: 53.8%
+
+Missingness by feature group:
+  Rice           :   0.0% avg missing
+  Water          :  23.1% avg missing
+  Koji           :   0.0% avg missing
+  Fermentation   :   2.9% avg missing
+  Additions      :  38.5% avg missing
+  Chemistry      :  32.5% avg missing
+  Processing     :  23.1% avg missing
+
+----------------------------------------------------------------------
+3. TARGET VARIABLE: WSET_Total_Score
+----------------------------------------------------------------------
+Valid values: 13 / 13
+Range:  36.0 - 49.0
+Mean:   40.69
+Median: 39.0
+Std:    3.79
+
+Quality-tier distribution:
+  Standard (35-40): 8
+  Premium (40-45): 3
+  Super-premium (>45): 2
+  Below-standard (<35): 0
+
+----------------------------------------------------------------------
+4. NUMERIC FEATURE SUMMARY
+----------------------------------------------------------------------
+                                  count       mean        std        min        max   missing%
+Rice_Polish_Ratio                 13.00      63.31       9.11      40.00      70.00       0.00
+Rice_Weight_kg                    13.00       5.82       5.04       0.07      15.00       0.00
+Water_Hardness_ppm                10.00      68.50      31.83      25.00     118.00      23.10
+Water_pH                          10.00       6.81       0.27       6.30       7.20      23.10
+Koji_Incubation_Temp_C            13.00      32.31       7.91      26.00      58.00       0.00
+Koji_Incubation_Hours             13.00      45.85      10.38      12.00      54.00       0.00
+Koji_Weight_kg                    13.00       1.46       1.26       0.02       3.75       0.00
+Duration_Days                     13.00      63.15      19.97      28.00      88.00       0.00
+Fermentation_Vessel_Volume_L      13.00      24.27      19.72       0.22      60.00       0.00
+Initial_Temperature_C             13.00      13.92       2.60       8.00      18.00       0.00
+Peak_Temperature_C                13.00      16.15       2.76      10.00      20.00       0.00
+Final_Temperature_C               13.00      12.23       2.59       7.00      15.00       0.00
+Moto_Duration_Days                13.00      16.46       3.91      14.00      28.00       0.00
+Moromi_Duration_Days              13.00      28.85       7.59      20.00      45.00       0.00
+Ambient_Humidity_Percent          10.00      61.30       6.06      50.00      70.00      23.10
+Addition_1_Rice_kg                 8.00       2.75       0.98       1.65       4.50      38.50
+Addition_1_Water_L                 8.00       4.13       1.46       2.48       6.75      38.50
+Addition_2_Rice_kg                 8.00       3.61       1.32       2.20       6.00      38.50
+Addition_2_Water_L                 8.00       5.42       1.98       3.30       9.00      38.50
+Addition_3_Rice_kg                 8.00       2.81       0.97       1.65       4.50      38.50
+Addition_3_Water_L                 8.00       4.22       1.46       2.48       6.75      38.50
+Initial_Brix/Sugar                 8.00      20.25       1.39      18.00      22.00      38.50
+Peak_Brix                          8.00      24.12       1.46      22.00      26.00      38.50
+Final_Brix                         8.00       7.25       1.98       4.00      10.00      38.50
+Initial_pH                        12.00       4.16       0.18       3.80       4.50       7.70
+Lowest_pH                          8.00       3.65       0.16       3.40       3.90      38.50
+Final_pH                          10.00       3.99       0.15       3.70       4.20      23.10
+Initial_Acidity_mL                 8.00       2.85       0.38       2.20       3.40      38.50
+Final_Acidity_mL                   8.00       5.95       0.99       4.20       7.20      38.50
+Peak_Fermentation_Day              9.00      14.44       3.09      10.00      20.00      30.80
+Pressing_Pressure_PSI             10.00       9.50       5.85       3.00      20.00      23.10
+Pasteurization_Temp_C              7.00      60.57       0.98      60.00      62.00      46.20
+Pasteurization_Duration_min        7.00      25.00       5.00      20.00      30.00      46.20
+Aging_Duration_Days               13.00      20.69      26.67       0.00      90.00       0.00
+Aging_Temperature_C               13.00      11.69       2.69       6.00      15.00       0.00
+
+Scale heterogeneity flags:
+  Rice_Weight_kg: max/min ratio = 206 (range 0.073 - 15)
+  Koji_Weight_kg: max/min ratio = 195 (range 0.019 - 3.8)
+  Fermentation_Vessel_Volume_L: max/min ratio = 268 (range 0.22 - 60)
+  Aging_Duration_Days: max/min ratio = inf (range 0 - 90)
+
+----------------------------------------------------------------------
+5. CATEGORICAL FEATURE SUMMARY
+----------------------------------------------------------------------
+
+  Moto_Type  (unique=2, NA=0)
+    Sokujo: 12
+    Kimoto: 1
+
+  Pressing_Method  (unique=4, NA=0)
+    Hydraulic press: 5
+    Bag press: 4
+    Centrifuge: 3
+    Traditional fune press: 1
+
+  Yeast_Propagation_Method  (unique=4, NA=0)
+    Starter culture: 6
+    Direct pitch: 4
+    Pre-culture: 2
+    Natural propagation: 1
+
+  Rice_Variety  (unique=6, NA=0)
+    Sake rice: 6
+    Yamada Nishiki: 3
+    AA-70 rice: 1
+    Titan (US local): 1
+    Gohyakumangoku: 1
+    Calrose: 1
+
+  Water_Source  (unique=10, NA=0)
+    Laboratory filtered: 2
+    Spring water: 2
+    Soft water: 2
+    Laboratory: 1
+    Sierra Nevada mountain: 1
+    Soft spring water: 1
+
+  Kojikin_Strain_characteristics  (unique=6, NA=0)
+    Yellow koji: 7
+    Premium white koji: 2
+    A. oryzae: 1
+    A. oryzae : 1
+    1-70A dried koji: 1
+    Standard yellow koji: 1
+
+  Yeast_Strain  (unique=10, NA=0)
+    K7: 3
+    K1801: 2
+    Hiroshima no.6 (H6): 1
+    Kyokai No.7 (K7): 1
+    K701: 1
+    K9: 1
+
+  Fermentation_Vessel_Type  (unique=8, NA=0)
+    Stainless steel: 5
+    Glass vessel: 2
+    Laboratory bottle: 1
+    Open-top tank: 1
+    Glass carboy: 1
+    Wooden barrel: 1
+
+  Temperature_Control_Method  (unique=7, NA=0)
+    Temperature control: 4
+    Ambient: 3
+    Water bath: 2
+    Incubator: 1
+    Temperature-controlled room: 1
+    Ambient brewery: 1
+
+  Filtration_Method  (unique=2, NA=7)
+    <NA>: 7
+    Charcoal: 3
+    Rough filter: 3
+
+  Lactic_Acid_Bacteria/lactic acid added  (unique=2, NA=9)
+    <NA>: 9
+    L-lactic (added): 3
+    Natural LAB: 1
+
+  Pasteurization_YN  (unique=2, NA=0)
+    Y: 7
+    N: 6
+
+----------------------------------------------------------------------
+6. CORRELATION ANALYSIS
+----------------------------------------------------------------------
+
+Top correlations with WSET_Total_Score (|r|):
+  + WSET_Palate_Score: 0.993
+  + WSET_Nose_Score: 0.991
+  + Pasteurization_Temp_C: 0.957
+  + Consumer_Acceptability_Score: 0.956
+  + Texture_Smoothness: 0.935
+  + Addition_1_Water_L: 0.911
+  + Addition_1_Rice_kg: 0.911
+  + Addition_3_Water_L: 0.909
+  + Addition_3_Rice_kg: 0.909
+  + Addition_2_Rice_kg: 0.903
+  + Addition_2_Water_L: 0.903
+  + Production_Cost_USD: 0.902
+  + WSET_Appearance_Score: 0.898
+  - Fructose_g_L: 0.865
+  - Total_Acid_g_L: 0.849
+
+High feature-feature correlations (|r| > 0.85):
+  Duration_Days  <->  Rice_Weight_kg: 0.851
+  Duration_Days  <->  Koji_Weight_kg: 0.854
+  Duration_Days  <->  Moromi_Duration_Days: 0.861
+  Duration_Days  <->  Lowest_pH: 0.878
+  Duration_Days  <->  Initial_Acidity_mL: 0.883
+  Duration_Days  <->  Peak_Fermentation_Day: 0.882
+  Rice_Polish_Ratio  <->  Water_pH: 0.861
+  Rice_Polish_Ratio  <->  Peak_Temperature_C: 0.851
+  Rice_Polish_Ratio  <->  Lowest_pH: 0.889
+  Rice_Polish_Ratio  <->  Final_pH: 0.899
+  Rice_Polish_Ratio  <->  Initial_Acidity_mL: 0.907
+  Rice_Polish_Ratio  <->  Pressing_Pressure_PSI: 0.934
+  Rice_Polish_Ratio  <->  Pasteurization_Temp_C: 0.951
+  Rice_Polish_Ratio  <->  Final_SMV: 0.907
+  Rice_Polish_Ratio  <->  Production_Cost_USD: 0.911
+  Rice_Weight_kg  <->  Koji_Weight_kg: 1.000
+  Rice_Weight_kg  <->  Fermentation_Vessel_Volume_L: 0.990
+  Rice_Weight_kg  <->  Moromi_Duration_Days: 0.956
+  Rice_Weight_kg  <->  Addition_1_Rice_kg: 1.000
+  Rice_Weight_kg  <->  Addition_1_Water_L: 1.000
+  Rice_Weight_kg  <->  Addition_2_Rice_kg: 0.994
+  Rice_Weight_kg  <->  Addition_2_Water_L: 0.994
+  Rice_Weight_kg  <->  Addition_3_Rice_kg: 0.987
+  Rice_Weight_kg  <->  Addition_3_Water_L: 0.987
+  Rice_Weight_kg  <->  Aging_Temperature_C: 0.866
+  Rice_Weight_kg  <->  Yield_Liters: 0.988
+  Water_Hardness_ppm  <->  Peak_Temperature_C: 0.862
+  Water_Hardness_ppm  <->  Final_Brix: 0.858
+  Water_Hardness_ppm  <->  Pasteurization_Temp_C: 0.856
+  Water_pH  <->  Lowest_pH: 0.922
+  Water_pH  <->  Initial_Acidity_mL: 0.950
+  Water_pH  <->  Pasteurization_Temp_C: 0.923
+  Water_pH  <->  Alcohol_Burn_Intensity: 0.893
+  Koji_Incubation_Temp_C  <->  Koji_Incubation_Hours: 0.995
+  Koji_Incubation_Temp_C  <->  Pasteurization_Temp_C: 0.924
+  Koji_Incubation_Temp_C  <->  Final_ABV_Percent: 0.903
+  Koji_Incubation_Temp_C  <->  Production_Cost_USD: 0.854
+  Koji_Incubation_Hours  <->  Pasteurization_Temp_C: 0.943
+  Koji_Incubation_Hours  <->  Final_ABV_Percent: 0.891
+  Koji_Incubation_Hours  <->  Production_Cost_USD: 0.878
+  Koji_Weight_kg  <->  Fermentation_Vessel_Volume_L: 0.989
+  Koji_Weight_kg  <->  Moromi_Duration_Days: 0.957
+  Koji_Weight_kg  <->  Addition_1_Rice_kg: 1.000
+  Koji_Weight_kg  <->  Addition_1_Water_L: 1.000
+  Koji_Weight_kg  <->  Addition_2_Rice_kg: 0.996
+  Koji_Weight_kg  <->  Addition_2_Water_L: 0.996
+  Koji_Weight_kg  <->  Addition_3_Rice_kg: 0.984
+  Koji_Weight_kg  <->  Addition_3_Water_L: 0.984
+  Koji_Weight_kg  <->  Aging_Temperature_C: 0.865
+  Koji_Weight_kg  <->  Yield_Liters: 0.987
+  Yeast_Pitch_Rate_cells_mL  <->  Addition_1_Rice_kg: 0.851
+  Yeast_Pitch_Rate_cells_mL  <->  Addition_1_Water_L: 0.851
+  Yeast_Pitch_Rate_cells_mL  <->  Addition_3_Rice_kg: 0.856
+  Yeast_Pitch_Rate_cells_mL  <->  Addition_3_Water_L: 0.856
+  Yeast_Pitch_Rate_cells_mL  <->  Final_Acidity_mL: 0.873
+  Fermentation_Vessel_Volume_L  <->  Moromi_Duration_Days: 0.931
+  Fermentation_Vessel_Volume_L  <->  Addition_1_Rice_kg: 0.995
+  Fermentation_Vessel_Volume_L  <->  Addition_1_Water_L: 0.995
+  Fermentation_Vessel_Volume_L  <->  Addition_2_Rice_kg: 0.987
+  Fermentation_Vessel_Volume_L  <->  Addition_2_Water_L: 0.987
+  Fermentation_Vessel_Volume_L  <->  Addition_3_Rice_kg: 0.989
+  Fermentation_Vessel_Volume_L  <->  Addition_3_Water_L: 0.989
+  Fermentation_Vessel_Volume_L  <->  Aging_Temperature_C: 0.901
+  Fermentation_Vessel_Volume_L  <->  Yield_Liters: 0.999
+  Initial_Temperature_C  <->  Peak_Temperature_C: 0.907
+  Initial_Temperature_C  <->  Final_Temperature_C: 0.921
+  Initial_Temperature_C  <->  Ambient_Humidity_Percent: 0.902
+  Initial_Temperature_C  <->  Final_Brix: 0.981
+  Initial_Temperature_C  <->  Initial_pH: 0.932
+  Initial_Temperature_C  <->  Final_pH: 0.891
+  Initial_Temperature_C  <->  Final_Acidity_mL: 0.909
+  Peak_Temperature_C  <->  Ambient_Humidity_Percent: 0.901
+  Peak_Temperature_C  <->  Final_Brix: 0.986
+  Peak_Temperature_C  <->  Initial_pH: 0.884
+  Peak_Temperature_C  <->  Final_pH: 0.927
+  Peak_Temperature_C  <->  Final_Acidity_mL: 0.886
+  Peak_Temperature_C  <->  Pressing_Pressure_PSI: 0.898
+  Peak_Temperature_C  <->  Pasteurization_Temp_C: 0.927
+  Peak_Temperature_C  <->  Final_SMV: 0.877
+  Peak_Temperature_C  <->  Glucose_g_L: 0.853
+  Final_Temperature_C  <->  Ambient_Humidity_Percent: 0.907
+  Final_Temperature_C  <->  Final_Brix: 0.975
+  Final_Temperature_C  <->  Final_pH: 0.908
+  Final_Temperature_C  <->  Final_Acidity_mL: 0.933
+  Final_Temperature_C  <->  Pressing_Pressure_PSI: 0.914
+  Final_Temperature_C  <->  Pasteurization_Temp_C: 0.851
+  Ambient_Humidity_Percent  <->  Final_Brix: 0.901
+  Ambient_Humidity_Percent  <->  Initial_pH: 0.951
+  Ambient_Humidity_Percent  <->  Final_pH: 0.955
+  Ambient_Humidity_Percent  <->  Final_Acidity_mL: 0.890
+  Ambient_Humidity_Percent  <->  Final_SMV: 0.927
+  Ambient_Humidity_Percent  <->  Glucose_g_L: 0.906
+  Ambient_Humidity_Percent  <->  Fructose_g_L: 0.897
+  Ambient_Humidity_Percent  <->  Texture_Viscosity: 0.909
+  Moto_Duration_Days  <->  Aging_Duration_Days: 0.939
+  Moromi_Duration_Days  <->  Addition_1_Rice_kg: 0.891
+  Moromi_Duration_Days  <->  Addition_1_Water_L: 0.891
+  Moromi_Duration_Days  <->  Addition_2_Rice_kg: 0.890
+  Moromi_Duration_Days  <->  Addition_2_Water_L: 0.890
+  Moromi_Duration_Days  <->  Addition_3_Rice_kg: 0.874
+  Moromi_Duration_Days  <->  Addition_3_Water_L: 0.874
+  Moromi_Duration_Days  <->  Lowest_pH: 0.882
+  Moromi_Duration_Days  <->  Initial_Acidity_mL: 0.909
+  Moromi_Duration_Days  <->  Peak_Fermentation_Day: 0.943
+  Moromi_Duration_Days  <->  Pressing_Pressure_PSI: 0.913
+  Moromi_Duration_Days  <->  Pasteurization_Duration_min: 0.876
+  Moromi_Duration_Days  <->  Aging_Temperature_C: 0.888
+  Moromi_Duration_Days  <->  Production_Cost_USD: 0.861
+  Moromi_Duration_Days  <->  Yield_Liters: 0.930
+  Addition_1_Rice_kg  <->  Addition_1_Water_L: 1.000
+  Addition_1_Rice_kg  <->  Addition_2_Rice_kg: 0.996
+  Addition_1_Rice_kg  <->  Addition_2_Water_L: 0.996
+  Addition_1_Rice_kg  <->  Addition_3_Rice_kg: 0.984
+  Addition_1_Rice_kg  <->  Addition_3_Water_L: 0.984
+  Addition_1_Rice_kg  <->  Pasteurization_Temp_C: 0.880
+  Addition_1_Rice_kg  <->  Aging_Temperature_C: 0.875
+  Addition_1_Rice_kg  <->  Total_Acid_g_L: 0.871
+  Addition_1_Rice_kg  <->  WSET_Nose_Score: 0.914
+  Addition_1_Rice_kg  <->  WSET_Palate_Score: 0.907
+  Addition_1_Rice_kg  <->  WSET_Total_Score: 0.911
+  Addition_1_Rice_kg  <->  Texture_Smoothness: 0.901
+  Addition_1_Rice_kg  <->  Production_Cost_USD: 0.881
+  Addition_1_Rice_kg  <->  Yield_Liters: 0.989
+  Addition_1_Water_L  <->  Addition_2_Rice_kg: 0.996
+  Addition_1_Water_L  <->  Addition_2_Water_L: 0.996
+  Addition_1_Water_L  <->  Addition_3_Rice_kg: 0.983
+  Addition_1_Water_L  <->  Addition_3_Water_L: 0.983
+  Addition_1_Water_L  <->  Pasteurization_Temp_C: 0.880
+  Addition_1_Water_L  <->  Aging_Temperature_C: 0.875
+  Addition_1_Water_L  <->  Total_Acid_g_L: 0.870
+  Addition_1_Water_L  <->  WSET_Nose_Score: 0.915
+  Addition_1_Water_L  <->  WSET_Palate_Score: 0.907
+  Addition_1_Water_L  <->  WSET_Total_Score: 0.911
+  Addition_1_Water_L  <->  Texture_Smoothness: 0.901
+  Addition_1_Water_L  <->  Production_Cost_USD: 0.881
+  Addition_1_Water_L  <->  Yield_Liters: 0.988
+  Addition_2_Rice_kg  <->  Addition_2_Water_L: 1.000
+  Addition_2_Rice_kg  <->  Addition_3_Rice_kg: 0.964
+  Addition_2_Rice_kg  <->  Addition_3_Water_L: 0.965
+  Addition_2_Rice_kg  <->  Pasteurization_Temp_C: 0.867
+  Addition_2_Rice_kg  <->  Aging_Temperature_C: 0.860
+  Addition_2_Rice_kg  <->  Total_Acid_g_L: 0.853
+  Addition_2_Rice_kg  <->  WSET_Nose_Score: 0.904
+  Addition_2_Rice_kg  <->  WSET_Palate_Score: 0.897
+  Addition_2_Rice_kg  <->  WSET_Total_Score: 0.903
+  Addition_2_Rice_kg  <->  Texture_Smoothness: 0.906
+  Addition_2_Rice_kg  <->  Production_Cost_USD: 0.884
+  Addition_2_Rice_kg  <->  Yield_Liters: 0.979
+  Addition_2_Water_L  <->  Addition_3_Rice_kg: 0.964
+  Addition_2_Water_L  <->  Addition_3_Water_L: 0.965
+  Addition_2_Water_L  <->  Pasteurization_Temp_C: 0.867
+  Addition_2_Water_L  <->  Aging_Temperature_C: 0.860
+  Addition_2_Water_L  <->  Total_Acid_g_L: 0.853
+  Addition_2_Water_L  <->  WSET_Nose_Score: 0.904
+  Addition_2_Water_L  <->  WSET_Palate_Score: 0.897
+  Addition_2_Water_L  <->  WSET_Total_Score: 0.903
+  Addition_2_Water_L  <->  Texture_Smoothness: 0.906
+  Addition_2_Water_L  <->  Production_Cost_USD: 0.884
+  Addition_2_Water_L  <->  Yield_Liters: 0.979
+  Addition_3_Rice_kg  <->  Addition_3_Water_L: 1.000
+  Addition_3_Rice_kg  <->  Pasteurization_Temp_C: 0.880
+  Addition_3_Rice_kg  <->  Aging_Temperature_C: 0.888
+  Addition_3_Rice_kg  <->  Total_Acid_g_L: 0.890
+  Addition_3_Rice_kg  <->  WSET_Nose_Score: 0.917
+  Addition_3_Rice_kg  <->  WSET_Palate_Score: 0.909
+  Addition_3_Rice_kg  <->  WSET_Total_Score: 0.909
+  Addition_3_Rice_kg  <->  Texture_Smoothness: 0.875
+  Addition_3_Rice_kg  <->  Production_Cost_USD: 0.855
+  Addition_3_Rice_kg  <->  Yield_Liters: 0.985
+  Addition_3_Water_L  <->  Pasteurization_Temp_C: 0.880
+  Addition_3_Water_L  <->  Aging_Temperature_C: 0.889
+  Addition_3_Water_L  <->  Total_Acid_g_L: 0.890
+  Addition_3_Water_L  <->  WSET_Nose_Score: 0.917
+  Addition_3_Water_L  <->  WSET_Palate_Score: 0.909
+  Addition_3_Water_L  <->  WSET_Total_Score: 0.909
+  Addition_3_Water_L  <->  Texture_Smoothness: 0.875
+  Addition_3_Water_L  <->  Production_Cost_USD: 0.855
+  Addition_3_Water_L  <->  Yield_Liters: 0.985
+  Initial_Brix/Sugar  <->  Peak_Brix: 0.970
+  Initial_Brix/Sugar  <->  Peak_Fermentation_Day: 0.889
+  Peak_Brix  <->  Peak_Fermentation_Day: 0.917
+  Final_Brix  <->  Initial_pH: 0.958
+  Final_Brix  <->  Final_pH: 0.891
+  Final_Brix  <->  Final_Acidity_mL: 0.919
+  Final_Brix  <->  Pressing_Pressure_PSI: 0.914
+  Final_Brix  <->  Pasteurization_Temp_C: 0.879
+  Final_Brix  <->  Final_SMV: 0.854
+  Final_Brix  <->  Amino_Acidity: 0.875
+  Final_Brix  <->  Glucose_g_L: 0.958
+  Final_Brix  <->  Fructose_g_L: 0.951
+  Final_Brix  <->  WSET_Appearance_Score: 0.856
+  Final_Brix  <->  Texture_Astringency: 0.897
+  Initial_pH  <->  Final_pH: 0.912
+  Initial_pH  <->  Final_Acidity_mL: 0.943
+  Initial_pH  <->  Final_SMV: 0.883
+  Initial_pH  <->  Glucose_g_L: 0.960
+  Initial_pH  <->  Fructose_g_L: 0.935
+  Lowest_pH  <->  Initial_Acidity_mL: 0.966
+  Lowest_pH  <->  Peak_Fermentation_Day: 0.866
+  Lowest_pH  <->  Pressing_Pressure_PSI: 0.885
+  Lowest_pH  <->  Pasteurization_Temp_C: 0.866
+  Lowest_pH  <->  Pasteurization_Duration_min: 0.884
+  Lowest_pH  <->  Aging_Temperature_C: 0.877
+  Lowest_pH  <->  Alcohol_Burn_Intensity: 0.945
+  Final_pH  <->  Final_Acidity_mL: 0.864
+  Final_pH  <->  Pressing_Pressure_PSI: 0.853
+  Final_pH  <->  Pasteurization_Temp_C: 0.935
+  Final_pH  <->  Final_SMV: 0.925
+  Final_pH  <->  Glucose_g_L: 0.897
+  Final_pH  <->  Fructose_g_L: 0.904
+  Final_pH  <->  Texture_Viscosity: 0.907
+  Final_pH  <->  Alcohol_Burn_Intensity: 0.856
+  Initial_Acidity_mL  <->  Pressing_Pressure_PSI: 0.916
+  Initial_Acidity_mL  <->  Pasteurization_Temp_C: 0.896
+  Initial_Acidity_mL  <->  Aging_Temperature_C: 0.895
+  Initial_Acidity_mL  <->  Alcohol_Burn_Intensity: 0.935
+  Initial_Acidity_mL  <->  Consumer_Acceptability_Score: 0.860
+  Initial_Acidity_mL  <->  Production_Cost_USD: 0.865
+  Final_Acidity_mL  <->  Pasteurization_Temp_C: 0.888
+  Final_Acidity_mL  <->  Final_SMV: 0.853
+  Final_Acidity_mL  <->  Final_Acidity: 0.853
+  Final_Acidity_mL  <->  Amino_Acidity: 0.957
+  Final_Acidity_mL  <->  Glucose_g_L: 0.934
+  Final_Acidity_mL  <->  Fructose_g_L: 0.938
+  Final_Acidity_mL  <->  Total_Acid_g_L: 0.871
+  Final_Acidity_mL  <->  WSET_Appearance_Score: 0.874
+  Final_Acidity_mL  <->  Texture_Smoothness: 0.905
+  Final_Acidity_mL  <->  Texture_Astringency: 0.955
+  Peak_Fermentation_Day  <->  Aging_Duration_Days: 0.871
+  Peak_Fermentation_Day  <->  Aging_Temperature_C: 0.919
+  Peak_Fermentation_Day  <->  Production_Cost_USD: 0.906
+  Pressing_Pressure_PSI  <->  Pasteurization_Temp_C: 0.891
+  Pressing_Pressure_PSI  <->  Aging_Temperature_C: 0.887
+  Pressing_Pressure_PSI  <->  Fructose_g_L: 0.854
+  Pressing_Pressure_PSI  <->  WSET_Appearance_Score: 0.855
+  Pressing_Pressure_PSI  <->  Alcohol_Burn_Intensity: 0.901
+  Pasteurization_Temp_C  <->  Aging_Temperature_C: 0.887
+  Pasteurization_Temp_C  <->  Final_SMV: 0.875
+  Pasteurization_Temp_C  <->  Final_Acidity: 0.923
+  Pasteurization_Temp_C  <->  Glucose_g_L: 0.890
+  Pasteurization_Temp_C  <->  Fructose_g_L: 0.959
+  Pasteurization_Temp_C  <->  Total_Acid_g_L: 0.926
+  Pasteurization_Temp_C  <->  Volatile_Acidity_g_L: 0.890
+  Pasteurization_Temp_C  <->  WSET_Appearance_Score: 1.000
+  Pasteurization_Temp_C  <->  WSET_Nose_Score: 0.943
+  Pasteurization_Temp_C  <->  WSET_Palate_Score: 0.943
+  Pasteurization_Temp_C  <->  WSET_Total_Score: 0.957
+  Pasteurization_Temp_C  <->  Texture_Smoothness: 0.943
+  Pasteurization_Temp_C  <->  Texture_Astringency: 0.861
+  Pasteurization_Temp_C  <->  Alcohol_Burn_Intensity: 0.936
+  Pasteurization_Temp_C  <->  Consumer_Acceptability_Score: 0.883
+  Pasteurization_Duration_min  <->  Aging_Temperature_C: 0.866
+  Pasteurization_Duration_min  <->  Consumer_Acceptability_Score: 0.903
+  Aging_Temperature_C  <->  Production_Cost_USD: 0.939
+  Aging_Temperature_C  <->  Yield_Liters: 0.899
+  Final_Acidity  <->  Total_Acid_g_L: 0.989
+  Final_Acidity  <->  Texture_Astringency: 0.878
+  Glucose_g_L  <->  Fructose_g_L: 0.974
+  Glucose_g_L  <->  Texture_Viscosity: 0.853
+  Glucose_g_L  <->  Texture_Astringency: 0.877
+  Fructose_g_L  <->  WSET_Appearance_Score: 0.921
+  Fructose_g_L  <->  WSET_Nose_Score: 0.860
+  Fructose_g_L  <->  WSET_Total_Score: 0.865
+  Fructose_g_L  <->  Texture_Smoothness: 0.899
+  Fructose_g_L  <->  Texture_Astringency: 0.883
+  Fructose_g_L  <->  Alcohol_Burn_Intensity: 0.898
+  Total_Acid_g_L  <->  WSET_Nose_Score: 0.865
+  Total_Acid_g_L  <->  Texture_Astringency: 0.888
+  WSET_Appearance_Score  <->  WSET_Nose_Score: 0.874
+  WSET_Appearance_Score  <->  WSET_Palate_Score: 0.860
+  WSET_Appearance_Score  <->  WSET_Total_Score: 0.898
+  WSET_Appearance_Score  <->  Texture_Smoothness: 0.870
+  WSET_Nose_Score  <->  WSET_Palate_Score: 0.975
+  WSET_Nose_Score  <->  WSET_Total_Score: 0.991
+  WSET_Nose_Score  <->  Texture_Smoothness: 0.942
+  WSET_Nose_Score  <->  Consumer_Acceptability_Score: 0.950
+  WSET_Nose_Score  <->  Production_Cost_USD: 0.913
+  WSET_Palate_Score  <->  WSET_Total_Score: 0.993
+  WSET_Palate_Score  <->  Texture_Smoothness: 0.911
+  WSET_Palate_Score  <->  Consumer_Acceptability_Score: 0.951
+  WSET_Palate_Score  <->  Production_Cost_USD: 0.886
+  WSET_Total_Score  <->  Texture_Smoothness: 0.935
+  WSET_Total_Score  <->  Consumer_Acceptability_Score: 0.956
+  WSET_Total_Score  <->  Production_Cost_USD: 0.902
+  Texture_Smoothness  <->  Production_Cost_USD: 0.893
+  Consumer_Acceptability_Score  <->  Production_Cost_USD: 0.860
+
+----------------------------------------------------------------------
+7. DATA QUALITY FLAGS
+----------------------------------------------------------------------
+Constant numeric columns: ['LAB_Addition_Timing', 'Addition_1_Day', 'Addition_2_Day', 'Addition_3_Day']
+Near-constant numeric columns (<=2 unique): ['Pasteurization_Temp_C', 'WSET_Appearance_Score']
+WARNING: Rice_Weight_kg spans laboratory (< 1 kg) to production (> 5 kg) scales. Consider scale normalisation or a scale indicator feature.
+WARNING: Vessel volumes range from micro (<1 L) to pilot (>20 L). Batch-size effects may confound quality predictions.
+
+----------------------------------------------------------------------
+8. MODELLING RECOMMENDATIONS
+----------------------------------------------------------------------
+
+Based on this EDA (n=13):
+
+  1. FEATURE SELECTION
+     - Exclude sensory / tasting features to prevent target leakage
+       (WSET component scores, texture, flavor flags are all measured
+        during the same evaluation as the target).
+     - Drop columns with >50% missingness.
+     - Retain domain-meaningful engineered features (ratios, deltas,
+       interaction terms, mechanistic features).
+
+  2. MODELLING APPROACH
+     - Ridge / Elastic Net as stable baselines with strong regularisation.
+     - Gaussian Process Regression for principled uncertainty estimates.
+     - Conservative tree ensembles (shallow depth, high min-leaf).
+     - LOOCV for unbiased generalisation estimates at n=13.
+
+  3. UNCERTAINTY
+     - Every prediction should carry a prediction interval.
+     - GPR posterior variance is the principled choice for small n.
+     - LOOCV residual-based t-intervals as a fallback.
+
+  4. DATA COLLECTION PRIORITIES
+     - Daily fermentation trajectory data (temp, Brix, pH) for future
+       time-series modelling.
+     - Complete water chemistry for every batch.
+     - Standardised sensory evaluation protocol.
+     - Production-scale indicator to model batch-size effects.
+
+
+======================================================================
+END OF EDA REPORT
+======================================================================

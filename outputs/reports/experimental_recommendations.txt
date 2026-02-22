@@ -1,0 +1,83 @@
+============================================================
+EXPERIMENTAL DESIGN RECOMMENDATIONS
+============================================================
+
+--- High-Impact Parameters to Vary ---
+  * Koji_Incubation_Hours (importance: 0.3816)
+    -> Systematically vary in new batches
+  * Koji_Incubation_Temp_C (importance: 0.3663)
+    -> Systematically vary in new batches
+  * Pasteurization_Duration_min (importance: 0.3370)
+    -> Systematically vary in new batches
+  * ph_change (importance: 0.3173)
+    -> Systematically vary in new batches
+  * Pasteurization_Temp_C (importance: 0.1814)
+    -> Systematically vary in new batches
+  * Addition_3_Rice_kg (importance: 0.1771)
+    -> Systematically vary in new batches
+  * Addition_3_Water_L (importance: 0.1768)
+    -> Systematically vary in new batches
+  * Addition_1_Rice_kg (importance: 0.1681)
+    -> Systematically vary in new batches
+  * Addition_1_Water_L (importance: 0.1677)
+    -> Systematically vary in new batches
+  * Final_Acidity_mL (importance: 0.1610)
+    -> Systematically vary in new batches
+
+--- Suggested Experimental Priorities ---
+
+1. RICE POLISH RATIO variations (40%, 50%, 60%, 70%)
+   - Strongest mechanistic predictor of quality tier
+   - Clear relationship with flavour complexity
+
+2. FERMENTATION TEMPERATURE profiles
+   - Test low-temp (8-12 C) vs standard (14-18 C)
+   - Critical for aromatic ester development
+
+3. FERMENTATION DURATION
+   - Extended moromi (35-45 days) for premium styles
+   - Document daily Brix/pH for trajectory modelling
+
+4. YEAST STRAIN comparisons
+   - K7 vs K9 vs K1801 with identical rice/process
+   - Isolate yeast contribution to flavour
+
+--- Data Collection Priorities ---
+
+For future batches, prioritise recording:
+  * Daily temperature and Brix readings (fermentation trajectory)
+  * Complete water chemistry (hardness, pH, mineral profile)
+  * Detailed timing of sandan-jikomi additions
+  * Final chemical panel (ABV, SMV, acidity, amino acid)
+  * Standardised sensory evaluation (WSET SAT framework)
+
+
+
+=== NORTHERN VIRGINIA MARKET OPTIMISATION ===
+
+Based on typical American craft sake preferences:
+
+1. SWEETNESS / DRYNESS (SMV Target)
+   - US market tends toward slightly sweeter than Japan
+   - Target SMV: 0 to +3 (balanced to slightly dry)
+   - Avoid extreme dry (>+7) for broader appeal
+
+2. AROMA PROFILE
+   - Fruit-forward is well-received
+   - K9 or K1801 yeasts for enhanced esters
+   - Lower fermentation temp (10-12 C) for aromatics
+
+3. RICE SELECTION
+   - Calrose for cost-effective production
+   - Yamada Nishiki for premium tier
+   - Titan (local) for craft narrative appeal
+
+4. QUALITY TIER POSITIONING
+   - Lead with Junmai (pure rice) messaging
+   - Premium range: 50-60% polish ratio
+   - Table sake: 68-70% polish for volume
+
+5. DISTINCTIVE ELEMENTS
+   - Kimoto method for complexity (if production allows)
+   - Local water story (Virginia springs)
+   - Consider pottery ageing for limited releases

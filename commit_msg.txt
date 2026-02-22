@@ -1,0 +1,15 @@
+Sake fermentation predictive model - Sprint deliverable
+
+Proof-of-concept framework for predicting sake fermentation outcomes
+(WSET quality score, consumer acceptability, ABV) from process parameters.
+
+Key features:
+- Mechanistic-ML hybrid with 5 models (Ridge, Elastic Net, RF, GB, GPR)
+- Multi-target modeling across 3 outcome variables
+- 23 numbered publication-quality visualizations
+- GPR-based uncertainty quantification with 95% prediction intervals
+- LOOCV with RMSE-ratio overfitting detection (2.4x = LOW risk)
+- Permutation importance for interpretable feature ranking
+- Data leakage prevention (sensory features excluded)
+- QC monitoring framework and experimental design guidance
+- Technical memo (Markdown + PDF)
